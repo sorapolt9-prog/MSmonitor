@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-11T23:04:26.567Z",
+  "updatedAt": "2026-12-11T23:17:37.037Z",
   "source": "Microsoft 365 Cloud Status + @MSFT365Status (RSS Bridges)",
   "count": 1,
   "items": [
     {
       "title": "Microsoft Admin Center",
       "description": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
-      "pubDate": "Fri, 11 Dec 2026 23:04:00 Z",
+      "pubDate": "Fri, 11 Dec 2026 23:17:00 Z",
       "link": "https://status.cloud.microsoft/",
       "source": "status.cloud.microsoft"
     }
