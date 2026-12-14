@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-14T17:28:39.675Z",
+  "updatedAt": "2026-12-14T17:38:21.537Z",
   "source": "Microsoft 365 Cloud Status + @MSFT365Status (RSS Bridges)",
   "count": 1,
   "items": [
     {
       "title": "Microsoft Admin Center",
-      "description": "Title: Some users may be unable to access multiple Microsoft 365 services User impact: Users may be unable to access multiple Microsoft 365 services. More info: Users able to access Microsoft 365 services, may experience issues with various functionalities. Impacted services include, but are not limited to: - SharePoint Online and OneDrive for Business Users may experience errors or delays accessing SharePoint sites, files or document libraries. - Office for the Web Users may be unable to open or access Office documents through web-based applications, or may experience errors when loading them. - Microsoft 365 admin center Users may be unable to access the Microsoft 365 admin center. - Microsoft Teams Users could experience failures loading chats, accessing meetings or retrieving content if dependent services are affected. - Microsoft Defender for Office 365 Users may encounter delays of over 2 hours for data in Threat Explorer and Advanced Hunting within Microsoft Defender for Office 365. - Microsoft Graph Users or applications may experience failures or delays when connecting to Microsoft Graph endpoints, potentially preventing applications from retrieving or updating Microsoft 365 data. Current status: We've rerouted requests to alternate infrastructure and telemetry is showing recovery. We’re monitoring for an extended period of time to confirm full remediation, and we will take additional actions to mitigate impact if required. Scope of impact: The majority of reports have been from the Europe region, however, the scope of the issue is still under investigation. This information may be updated as our investigation continues. Root cause: An Azure DNS network level issue in West Europe resulted in impact to multiple Microsoft 365 services. Next update by: Monday, December 14, 2026, at 6:30 PM UTC",
-      "pubDate": "Mon, 14 Dec 2026 16:42:14 Z",
+      "description": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
+      "pubDate": "Mon, 14 Dec 2026 17:38:00 Z",
       "link": "https://status.cloud.microsoft/",
       "source": "status.cloud.microsoft"
     }
